@@ -23,7 +23,7 @@ export default function Navbar({darkmode,setDarkmode}) {
     ${darkmode ? "bg-[#404363] text-white" : "bg-white text-black"}
   `}
 >
-        <p>Extensions</p>
+        <p className="font-bold text-2xl">Extensions</p>
         <div className="flex items-center gap-2">
         <ToggleSwitch enabled={darkmode} setEnabled={setDarkmode}/> 
         <p>Dark Mode</p>
