@@ -22,11 +22,12 @@ export default function Navbar({darkmode,setDarkmode}) {
     px-4 mt-4 shadow-md mx-auto
     ${darkmode ? "bg-[#404363] text-white" : "bg-white text-black"}
   `}
->
-        <p className="font-bold text-2xl">Extensions</p>
+><div className="flex">
+    <img src={new URL("./logoexten-removebg-preview.png", import.meta.url).href} alt="" />
+        <h1 className={`font-bold text-2xl mt-1.5 ${darkmode ? "text-white" : "text-black"}`}>Extensions</h1></div>
         <div className="flex items-center gap-2">
         <ToggleSwitch enabled={darkmode} setEnabled={setDarkmode}/> 
-        <p>Dark Mode</p>
+        <img src={new URL(darkmode ? "./icon-sun.svg" : "./icon-moon.svg", import.meta.url).href} alt="" />
         </div>
         
       </nav>
